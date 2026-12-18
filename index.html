@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  <main class="mainContainer">
+    <div class="container">
+      
+      <header class="header">
+        <h1>Weather App</h1>
+        <p>Discover the weather around you</p>
+      </header>
+      
+      <div class="searchBox">
+        <input type="text" id="city" placeholder="Enter city name...">
+        <button id="search">Search</button>
+      </div>
+      
+      <p id="message"></p>
+      
+      <section class="weatherInfo">
+        
+        <div class="location">
+          <h2 id="name">City Name</h2>
+          <p id="region">Region</p>
+          <p id="country">Country</p>
+          <p id="localtime">Local Time</p>
+        </div>
+        
+        <div class="temperature">
+          <h1><span id="temp">--</span>°C</h1>
+          <p id="condition">Weather condition</p>
+        </div>
+        
+        <div class="details">
+          
+          <div class="detailCard">
+            <span>Feels Like</span>
+            <h3><span id="feelslike">--</span>°C</h3>
+          </div>
+          
+          <div class="detailCard">
+            <span>Humidity</span>
+            <h3><span id="humidity">--</span>%</h3>
+          </div>
+          
+          <div class="detailCard">
+            <span>Wind Speed</span>
+            <h3><span id="wind">--</span> km/h</h3>
+          </div>
+          
+          <div class="detailCard">
+            <span>Timezone</span>
+            <h3 id="tz_id">--</h3>
+          </div>
+          
+        </div>
+        
+      </section>
+      
+      <footer>
+        <p>Weather information powered by WeatherAPI</p>
+      </footer>
+      
+    </div>
+  </main>
+  
+  <script src="script.js"></script>
+</body>
+
+</html>
